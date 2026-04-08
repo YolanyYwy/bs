@@ -1,0 +1,79 @@
+{
+  "timestamp": "20260323_162930",
+  "dataset_name": "PHM2016_4A_train",
+  "data_path": "/root/TimeSeriesScientist/dataset/PHM2016_4A_train.csv",
+  "result_path": null,
+  "task_type": "regression",
+  "results": {
+    "A": {
+      "ensemble": {
+        "mae": 1.7080037944629456,
+        "mse": 5.672527138367134,
+        "rmse": 2.3817067700216863,
+        "r2": 0.8616695922242947
+      },
+      "best_single": {
+        "mae": 1.7413658572353725,
+        "mse": 5.706448902766122,
+        "rmse": 2.3888174695372024,
+        "r2": 0.8608423751150022
+      },
+      "best_single_name": "GradientBoosting",
+      "selected": [
+        "XGBoost",
+        "GradientBoosting",
+        "Lasso"
+      ]
+    },
+    "B": {
+      "ensemble": {
+        "mae": 1.8287585206293122,
+        "mse": 6.641240997106961,
+        "rmse": 2.577060534234103,
+        "r2": 0.8380465085741333
+      },
+      "best_single": {
+        "mae": 1.7862921327714116,
+        "mse": 6.530623378601457,
+        "rmse": 2.555508438374144,
+        "r2": 0.8407440329582032
+      },
+      "best_single_name": "SVR",
+      "selected": [
+        "Ridge",
+        "LinearRegression",
+        "SVR"
+      ]
+    },
+    "C": {
+      "ensemble": {
+        "mae": 1.7265462407808816,
+        "mse": 5.880745958566759,
+        "rmse": 2.425024939782426,
+        "r2": 0.8565919621659075
+      },
+      "best_single": {
+        "mae": 1.7401630413142635,
+        "mse": 5.654029582430697,
+        "rmse": 2.3778203427573534,
+        "r2": 0.862120674148299
+      },
+      "best_single_name": "GradientBoosting"
+    },
+    "D": {
+      "ensemble": {
+        "mae": 1.829881140542173,
+        "mse": 5.369459214386296,
+        "rmse": 2.317209359204795,
+        "r2": 0.8589638932795379
+      },
+      "best_single": {
+        "mae": 1.864839861305367,
+        "mse": 5.6048466870876466,
+        "rmse": 2.3674557413154838,
+        "r2": 0.852781123023714
+      },
+      "best_single_name": "Lasso"
+    }
+  }
+}
